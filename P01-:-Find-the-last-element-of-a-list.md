@@ -32,6 +32,8 @@ Now that, we have a class, towards finding the last-element, we follow a recursi
     }
 ```
 
-The tests in [ListP01Tests.swift](https://github.com/ganesh47/swift-99-problems/blob/main/Tests/ListTests/LIstP01Tests.swift), just describe  
-3 different cases, with two different types, one for integer, another for string, with one case with just one-element.
+The tests in [ListP01Tests.swift](https://github.com/ganesh47/swift-99-problems/blob/main/Tests/ListTests/LIstP01Tests.swift), just describe 3 different cases. 
+* Two different types, one for integer, 
+* another for string, with 
+* one case with just one-element.
 Please note, we still don't yet support empty-lists.
