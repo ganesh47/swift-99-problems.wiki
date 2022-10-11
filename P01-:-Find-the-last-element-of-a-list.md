@@ -1,4 +1,4 @@
-#This is the first problem, we are tackling.
+# P01 : Find the last element of a list
 
 A list is composed of a first element (head) and a tail, which could be empty, and which is a list itself.
 We are going to be looking at a linked list.
