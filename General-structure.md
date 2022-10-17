@@ -36,3 +36,6 @@ The tests in [ListP01Tests.swift](https://github.com/ganesh47/swift-99-problems/
 * another for string, with 
 * one case with just one-element.
 Please note, we still don't yet support empty-lists.
+
+This is then followed for all problems.
+The code-comments are brief and tests are useful to understand the context, better
